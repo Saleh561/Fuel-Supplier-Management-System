@@ -68,9 +68,3 @@ Includes pre-built queries covering multi-table `INNER` and `LEFT` joins, aggreg
 2. **Open `FuelSupplierDB.sql`** in SSMS or Azure Data Studio.
 3. **Create and select the database** (ensure `USE FuelSupplierDB;` is active after creating the database), then execute the script sections sequentially from Step 1 to Step 14.
 
----
-
-## Recommended Repo Details
-* **Repository Name:** `fuel-supplier-management-db`
-* **About Description:** `End-to-end T-SQL relational database system for fuel supply chain management featuring normalized schema, views, stored procedures, triggers, and reporting.`
-* **Topics:** `sql` `t-sql` `sql-server` `database-design` `dbms` `stored-procedures` `triggers` `relational-database`
